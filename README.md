@@ -23,7 +23,7 @@ Site web officiel du serveur Minecraft **Meteorite SMP** - Un serveur Hardcore u
 - Animations fluides
 - Compatible mobile/desktop
 
-## 📁 Structure des Fichiers
+## 📂 Structure des Fichiers
 
 ```
 meteorite-smp-website/
@@ -53,7 +53,7 @@ meteorite-smp-website/
 ### Option 3 : Autre hébergement
 - Uploadez simplement les fichiers sur votre serveur web favori
 
-## 📝 Personnalisation
+## 🎨 Personnalisation
 
 ### Changer les couleurs
 Modifiez les variables CSS dans `style.css` :
