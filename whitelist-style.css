@@ -1,0 +1,194 @@
+.whitelist-header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--accent-color) 100%);
+    color: white;
+    padding: 3rem 0;
+    text-align: center;
+}
+
+.whitelist-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.whitelist-header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.whitelist-content {
+    padding: 4rem 0;
+    background: white;
+}
+
+.form-container {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+.form-info {
+    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+    padding: 2rem;
+    border-radius: 10px;
+    border-left: 5px solid var(--accent-color);
+    height: fit-content;
+}
+
+.form-info h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+}
+
+.form-info ul {
+    list-style: none;
+}
+
+.form-info li {
+    color: #333;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+.whitelist-form {
+    background: white;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="number"],
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: inherit;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(15, 52, 96, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.form-group small {
+    display: block;
+    margin-top: 0.3rem;
+    color: #666;
+    font-size: 0.85rem;
+}
+
+.form-group.checkbox {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+}
+
+.form-group.checkbox input[type="checkbox"] {
+    width: auto;
+    margin-top: 0.4rem;
+    cursor: pointer;
+}
+
+.form-group.checkbox label {
+    margin-bottom: 0;
+    cursor: pointer;
+    font-weight: normal;
+}
+
+.whitelist-form button {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.1rem;
+    margin-top: 1rem;
+}
+
+.success-message {
+    background: linear-gradient(135deg, #c8e6c9 0%, #81c784 100%);
+    color: #1b5e20;
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    border-left: 5px solid #2e7d32;
+}
+
+.success-message h3 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.success-message p {
+    margin-bottom: 0.5rem;
+}
+
+.faq-section {
+    background: #f9f9f9;
+    padding: 3rem;
+    border-radius: 10px;
+}
+
+.faq-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.faq-item {
+    background: white;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--gold);
+}
+
+.faq-item h4 {
+    color: var(--accent-color);
+    margin-bottom: 0.5rem;
+}
+
+.faq-item p {
+    color: #555;
+    line-height: 1.6;
+}
+
+@media (max-width: 968px) {
+    .form-container {
+        grid-template-columns: 1fr;
+    }
+
+    .form-info {
+        height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .whitelist-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .faq-section {
+        padding: 1.5rem;
+    }
+}

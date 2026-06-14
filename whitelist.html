@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whitelist - Meteorite SMP</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="whitelist-style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🌠 Meteorite SMP</div>
+            <ul class="nav-links">
+                <li><a href="index.html#accueil">Accueil</a></li>
+                <li><a href="index.html#serveur">Serveur</a></li>
+                <li><a href="regles.html">Règles</a></li>
+                <li><a href="whitelist.html">Whitelist</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="whitelist-header">
+        <div class="container">
+            <h1>✅ Demande de Whitelist</h1>
+            <p>Remplissez le formulaire ci-dessous pour rejoindre Meteorite SMP</p>
+        </div>
+    </section>
+
+    <section class="whitelist-content">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-info">
+                    <h2>Avant de postuler</h2>
+                    <ul>
+                        <li>✅ Lisez attentivement les règles du serveur</li>
+                        <li>✅ Ayez un compte Minecraft légitime</li>
+                        <li>✅ Soyez âgé d'au moins 13 ans</li>
+                        <li>✅ Soyez disposé à jouer en mode Hardcore</li>
+                        <li>✅ Respectez les autres joueurs</li>
+                    </ul>
+                </div>
+
+                <form id="whitelistForm" class="whitelist-form">
+                    <div class="form-group">
+                        <label for="username">Pseudo Minecraft *</label>
+                        <input type="text" id="username" name="username" placeholder="Votre pseudo exact" required>
+                        <small>Attention: le pseudo doit être exactement comme dans votre compte Minecraft</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="votre.email@example.com" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="discord">Pseudo Discord *</label>
+                        <input type="text" id="discord" name="discord" placeholder="VotreUsername#1234" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="age">Âge *</label>
+                        <input type="number" id="age" name="age" min="13" placeholder="Vous devez avoir au moins 13 ans" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="presentation">Présentation (200 caractères max) *</label>
+                        <textarea id="presentation" name="presentation" placeholder="Présentez-vous et dites pourquoi vous voulez rejoindre Meteorite SMP..." maxlength="200" rows="4" required></textarea>
+                        <small>Vous devez vous présenter pour avoir une chance d'être accepté</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="experience">Votre expérience Minecraft</label>
+                        <select id="experience" name="experience">
+                            <option value="">-- Sélectionnez --</option>
+                            <option value="debutant">Débutant (moins de 50 heures)</option>
+                            <option value="intermediaire">Intermédiaire (50-200 heures)</option>
+                            <option value="confirme">Confirmé (200+ heures)</option>
+                            <option value="expert">Expert (1000+ heures)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="rules" name="rules" required>
+                        <label for="rules">J'accepte les règles du serveur et je m'engage à les respecter *</label>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="hardcore" name="hardcore" required>
+                        <label for="hardcore">Je comprends que c'est un serveur Hardcore et que je n'ai qu'une seule vie *</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Soumettre ma candidature</button>
+                </form>
+
+                <div id="successMessage" class="success-message" style="display:none;">
+                    <h3>✅ Candidature envoyée !</h3>
+                    <p>Merci d'avoir postulé pour rejoindre Meteorite SMP.</p>
+                    <p>Votre candidature a été reçue et sera examinée par les modérateurs.</p>
+                    <p>Vous recevrez une réponse sur Discord dans les 24-48 heures.</p>
+                </div>
+            </div>
+
+            <div class="faq-section">
+                <h2>❓ Questions Fréquentes</h2>
+                <div class="faq-item">
+                    <h4>Combien de temps faut-il pour être accepté ?</h4>
+                    <p>Les candidatures sont généralement examinées dans les 24-48 heures. Assurez-vous que Discord est bien configuré pour recevoir nos messages.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Puis-je rejoindre si je suis très jeune ?</h4>
+                    <p>Vous devez avoir au moins 13 ans pour jouer sur le serveur. C'est une règle ferme pour la sécurité de nos joueurs.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Que se passe-t-il si je meurs ?</h4>
+                    <p>C'est un serveur Hardcore ! Si vous mourez, c'est définitif. Votre aventure sur Meteorite SMP se termine. Pas de revive, pas de second chance.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>Puis-je utiliser des mods ?</h4>
+                    <p>Certains mods sont autorisés (mods de performance, shaders). Consultez la liste approuvée avant d'installer quoi que ce soit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Meteorite SMP. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="whitelist.js"></script>
+</body>
+</html>
